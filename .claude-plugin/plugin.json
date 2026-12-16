@@ -1,0 +1,10 @@
+{
+  "name": "clientes",
+  "version": "0.1.0",
+  "description": "Painel lateral com projetos agrupados por cliente, cada cliente com sua cor",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "Jeff"
+  }
+}
